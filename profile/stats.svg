@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Vimukthi Jayasinghe's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 6, Total Commits  (last year) : 1129, Total PRs: 897, Total PRs Merged: 850, Merged PRs Percentage: 94.76, Total PRs Reviewed: 189, Total Issues: 107, Contributed to (last year): 36</desc>
+        <desc id="descId">Total Stars Earned: 6, Total Commits  (last year) : 1145, Total PRs: 897, Total PRs Merged: 850, Merged PRs Percentage: 94.76, Total PRs Reviewed: 189, Total Issues: 108, Contributed to (last year): 37</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.02890843062461;
+        stroke-dashoffset: 89.2355443864824;
       }
     }
   
@@ -252,7 +252,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >107</text>
+      >108</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
@@ -267,7 +267,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >36</text>
+      >37</text>
     </g>
   </g>
     </svg>
